@@ -1,0 +1,176 @@
+body{
+    width: 100%;
+    height: 100vh;
+    color: white;
+    background-color: #050827;
+}
+header{
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    background-color: #050827;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+.hero{
+    width: 100%;
+    height: 350px;
+    background-image: url(./assets/black-friday-sales-sign-neon-light_23-2151833076.jpg);
+    background-size: 100% 350px;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding-left: 30px;
+    color: white;
+    border-radius: 15px;
+}
+.hero button,button{
+    width: 150px;
+    padding: 5px 10px;
+    border-radius: 12px;
+    background-color: #050827;
+    border: 1px solid black;
+    color: white;
+}
+.btn{
+    background-color: #050827;
+    color: white;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 10px 5px;
+    margin: 5px;
+} 
+.ad,.info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ad .benefit,.info .benefit{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.pproducts{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pproduct-list{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    overflow-x: scroll;   
+}
+.box{
+    width: 250px; 
+    height: 300px; 
+    border: 2px solid black; 
+    border-radius: 12px; 
+    padding: 10px;
+}
+.box img{
+    width: 220px;
+    height: 150px;
+    border-radius: 12px;
+}
+.pbrands{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+.pbrands .brands .top{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.pbrands .brands .top img{
+    width: 150px;
+}
+.pbrands .brands .bottom{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.pbrands .brands img{
+    width: 100px;
+    height: 75px;
+    border-radius: 12px;
+    border: 2px solid black;
+    margin-bottom: 10px;
+    transition: all 1s ease;
+}
+.pbrands .brands img:hover{
+    scale: 1.23;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.info .benefit .bi{
+    margin-bottom: 5px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+}
+@media (max-width:600px) {
+    body{
+        font-size: small;
+    }
+    /* .ad,.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    } */
+    .pproduct-list{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    height: 300px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    gap: 30px;   
+    }
+    .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    }
+    .info .benefit{
+        border-bottom: 1px solid black;
+        padding: 5px;
+    }
+    .pbrands{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    }
+    .pbrands .list{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./assets/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/bootstrap-icons-1.13.1/bootstrap-icons-1.13.1/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sts.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy quality products at an affordable rate">
+    <title>Products page</title>
+</head>
+<body>
+    <header>
+        <h1>e-Shop</h1>
+        <div class="end">
+            <span class="endq bi bi-cart-fill fs-1 text-dark" id="cart-icon"><p class="total">0</p></span> 
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="stuff" id="allProducts">
+                <span class="aside-view" id="aside-view"><i class="bi bi-filter fs-3 text-primary"></i></span>
+                <aside id="aside">
+                    <h2>Filter</h2>
+                    <span class="fs-4">Name</span>
+                    <input type="search" id="search" placeholder="Search products...">
+                    <span class="fs-4">Category</span>
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="laptop">Laptops</option>
+                        <option value="phone">Phones</option>
+                        <option value="watch">Wrist Watch</option>
+                        <option value="accessories">Accessories</option>
+                    </select>
+                    <span class="fs-4">Minimum Price</span>
+                    <input type="number" id="minPrice" placeholder="Min Price">
+                    <span class="fs-4">Maximum Price</span>
+                    <input type="number" id="maxPrice" placeholder="Max Price">
+                    <span class="aside-cancel" id="aside-cancel">X</span>
+                </aside>
+                <section id="productList">
+                    <!-- <div class="box">
+                        <img src="./assets/images/dell.jpg" alt="dell pc">
+                        <h4>Dell</h4>
+                        <p>$120</p>
+                        <button onclick="addToCart(0)" class="btn">Add to cart</button><button onclick="buyItem(0)" class="btn">Buy now</button>
+                    </div> -->
+                </section>
+            </div>
+            <div class="cart hide" id="cart">
+                <div class="cart-items" id="cart-items">
+                    <h2>Cart</h2>
+                    <div class="cart-list" id="cart-list">
+                        <!-- <div class="cart-item">
+                            <h4>Dell latitude 8642732</h4>
+                            <p>price: $100</p>
+                            <button>Buy Now</button>
+                            <button>Delete</button>
+                        </div> -->
+                    </div>
+                    <p class="cancel" id="cart-close">X</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="contact">
+            <h2>Get In Touch With Us Today</h2>
+            <div class="info">
+                <div class="benefit">
+                    <i class="bi bi-geo-alt fs-4 text-success me-3"></i>
+                    <h3 class="fs-3">123 open street</h3>
+                </div>
+                <div class="benefit">
+                    <i class="bi bi-telephone fs-4 text-danger me-3"></i>
+                    <h3 class="fs-3">+234-567-890-1234</h3>
+                </div>
+                <div class="benefit">
+                    <i class="bi bi-envelope fs-4 text-danger me-3"></i>
+                    <h3 class="fs-3">johndoe123@email.com</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy;<span id="year">2025</span> . <a href="https://wa.me/qr/3ZFKSFZRZMHFF1">Okiemute</a></p>
+    </footer>
+<script src="index.js"></script>
+</body>
+</html>
